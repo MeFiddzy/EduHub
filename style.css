@@ -3,6 +3,11 @@ body {
     font-weight: 400;
     background-color: azure;
     color: black;
+
+    background-image: url("background.jpg");
+    background-size: 500px;
+    background-position: center;
+    background-repeat: repeat;
 }
 
 h1,p,button {
@@ -10,12 +15,8 @@ h1,p,button {
     font-weight: 300;
 }
 
-.presentation {
-    background-color: #dff;
-    width: 30%;
-    min-width: 280px;
-    border-radius: 15px;
-    padding: 20px;
+button{
+    color: azure;
 }
 
 .background{
@@ -28,6 +29,15 @@ h1,p,button {
     width: 75%;
     border: 2px solid black;
     border-style: solid;
+    background-color: azure;
+}
+
+.presentation {
+    background-color: #dff;
+    width: 30%;
+    min-width: 280px;
+    border-radius: 15px;
+    padding: 20px;
 }
 
 .authentification{
@@ -73,3 +83,17 @@ h1,p,button {
     border-radius: 15px;
 }
 
+#registration_button{
+    border-radius: 5px;
+    background-color: #033;
+    border: 2px black;
+    border-style: solid;
+}
+
+#registration_button:hover{
+    background-color: #022;
+}
+
+#registration_button:active{
+    background-color: #fff;
+}
