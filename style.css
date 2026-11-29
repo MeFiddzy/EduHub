@@ -1,16 +1,75 @@
-body{
+body {
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 400;
     background-color: azure;
-}
-
-p, h1{
     color: black;
 }
 
-.presentation{
-    display: block;
-    justify-self: left;
-    background-color: #aee;
-    width: 30%;
-    border-radius: 15px;
-    padding: 5px;
+h1,p,button {
+    font-family: "Aldrich", sans-serif;
+    font-weight: 300;
 }
+
+.presentation {
+    background-color: #dff;
+    width: 30%;
+    min-width: 280px;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.background{
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-self: center;
+    justify-content: start;
+    height: 100%;
+    width: 75%;
+    border: 2px solid black;
+    border-style: solid;
+}
+
+.authentification{
+    margin-left: auto;
+    display: flex;
+    justify-self: end;
+    background-color: #033;
+    color: azure;
+    width: auto;
+    border-radius: 15px;
+}
+
+.login{
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+}
+
+#login_button{
+    border-radius: 5px;
+    background-color: #588;
+    border: 2px black;
+    border-style: solid;
+}
+
+#login_button:hover{
+    background-color: #8aa;
+}
+
+#login_button:active{
+    background-color: #eee;
+}
+
+.registration{
+    background-color: #588;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+}
+

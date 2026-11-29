@@ -5,6 +5,7 @@
             EduHub
         </title>
         <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,9 +13,30 @@
 
     </head>
     <body>
-        <div class="presentation">
-            <h1>Bine ai venit!</h1> <br>
-            <p>EduHub este o platformă cu scop educativ, plin cu materiale necesare pentru Evaluarea Națională. Mai mult nu știu ce să zic...</p>
+        <div class="background">
+            <div class="presentation">
+                <h1>Bine ai venit!</h1> <br>
+                <p>EduHub este o platformă cu scop educativ, plin cu materiale necesare pentru Evaluarea Națională. Mai mult nu știu ce să zic...</p>
+            </div>
+            <div class="authentification">
+                <div class="login">
+                    <h1>
+                        Login
+                    </h1>
+                    <a>Nume utilizator / email: </a> <input id="login_username">
+                    <a>Parolă: </a> <input id="login_password" type="password">
+                    <button id="login_button">Autentificăte</button>
+                </div>
+                <div class="registration">
+                    <h1>
+                        Registreazăte
+                    </h1>
+                    <a>Nume utilizator: </a> <input id="registration_username">
+                    <a>Parolă: </a> <input id="registration_password" type="password">
+                    <a>Confirmare parolă: </a> <input id="registration_password_confirmation" type="password">
+                    <button id="registration_button">Registreazăte</button>
+                </div>
+            </div>
         </div>
     </body>
 </html>
