@@ -29,11 +29,13 @@ button{
     width: 75%;
     border: 2px solid black;
     border-style: solid;
+    border-radius: 30px;
     background-color: azure;
 }
 
 .presentation {
-    background-color: #dff;
+    background-color: #8bb;
+    color: #033;
     width: 30%;
     min-width: 280px;
     border-radius: 15px;
@@ -45,7 +47,7 @@ button{
     display: flex;
     justify-self: end;
     background-color: #033;
-    color: azure;
+    color: #588;
     width: auto;
     border-radius: 15px;
 }
@@ -61,20 +63,22 @@ button{
 #login_button{
     border-radius: 5px;
     background-color: #588;
+    color: #033;
     border: 2px black;
     border-style: solid;
 }
 
 #login_button:hover{
-    background-color: #8aa;
+    background-color: #255;
 }
 
 #login_button:active{
-    background-color: #eee;
+    background-color: #033;
 }
 
 .registration{
     background-color: #588;
+    color: #033;
     padding: 10px;
     display: flex;
     gap: 10px;
@@ -86,14 +90,15 @@ button{
 #registration_button{
     border-radius: 5px;
     background-color: #033;
+    color: #588;
     border: 2px black;
     border-style: solid;
 }
 
 #registration_button:hover{
-    background-color: #022;
+    background-color: #255;
 }
 
 #registration_button:active{
-    background-color: #fff;
+    background-color: #588;
 }
