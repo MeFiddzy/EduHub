@@ -4,13 +4,15 @@ body {
     background-color: azure;
     color: black;
 
-    background-image: url("background.jpg");
+    background-image: url("images/background.jpg");
     background-size: 500px;
     background-position: center;
     background-repeat: repeat;
+
+    display: flex;
 }
 
-h1,p,button {
+h1,p,button,a {
     font-family: "Aldrich", sans-serif;
     font-weight: 300;
 }
@@ -41,6 +43,10 @@ button{
     border-radius: 15px;
     padding: 20px;
 }
+
+
+
+
 
 .authentification{
     margin-left: auto;
@@ -76,6 +82,7 @@ button{
     background-color: #033;
 }
 
+
 .registration{
     background-color: #588;
     color: #033;
@@ -101,4 +108,38 @@ button{
 
 #registration_button:active{
     background-color: #588;
+}
+
+
+
+.profile{
+    display: flex;
+    flex-direction: column;
+    background-color: azure;
+    border: 2px black;
+    border-style: solid;
+    width: auto;
+    margin: 10px;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.pfp{
+    background-image: url(images/pfp.jpg);
+    background-position: center;
+    background-size: 200px;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
+
+.not_registered{
+    width: 100%;
+    background-color: #033;
+    color: #8bb;
+    margin: 10px;
+    width: auto;
+    height: auto;
+    border-radius: 15px;
+    justify-items: center;
 }
