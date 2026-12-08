@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="utf-8">
         <title>
             EduHub
         </title>
@@ -23,9 +24,9 @@
                     <h1>
                         Login
                     </h1>
-                    <a>Nume utilizator / email: </a> <input id="login_username">
+                    <a>Nume utilizator</a> <input id="login_username">
                     <a>Parolă: </a> <input id="login_password" type="password">
-                    <button id="login_button">Autentificăte</button>
+                    <button id="login_button" onclick="login()">Autentificăte</button>
                 </div>
                 <div class="registration">
                     <h1>
@@ -34,7 +35,7 @@
                     <a>Nume utilizator: </a> <input id="registration_username">
                     <a>Parolă: </a> <input id="registration_password" type="password">
                     <a>Confirmare parolă: </a> <input id="registration_password_confirmation" type="password">
-                    <button id="registration_button">Registreazăte</button>
+                    <button id="registration_button" onclick="registration()">Înegistrează-te</button>
                 </div>
             </div>
         </div>
