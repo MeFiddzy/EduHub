@@ -49,6 +49,10 @@
             "Npgsql": {
               "target": "Package",
               "version": "[11.0.0, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[10.*, )"
             }
           },
           "imports": [

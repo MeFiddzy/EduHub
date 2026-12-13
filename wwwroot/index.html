@@ -35,14 +35,16 @@
                     <a>Nume utilizator: </a> <input id="registration_username">
                     <a>Parolă: </a> <input id="registration_password" type="password">
                     <a>Confirmare parolă: </a> <input id="registration_password_confirmation" type="password">
-                    <button id="registration_button" onclick="registration()">Înegistrează-te</button>
+                    <button id="registration_button" onclick="register()">Înegistrează-te</button>
                 </div>
             </div>
         </div>
         <div class="profile">
             <div class="pfp"></div>
-            <div class="not_registered">
-                <a>Intră în cont!</a>
+            <div class="registered">
+                <a id="username"></a>
+                <a id="password"></a>
+                <button id="delete_button" onclick="deleteUser()">Delete user</button>
             </div>
         </div>
     </body>

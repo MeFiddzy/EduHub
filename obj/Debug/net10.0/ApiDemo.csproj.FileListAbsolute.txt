@@ -35,5 +35,9 @@ C:\Users\raile\Documents\EduHub\obj\Debug\net10.0\refint\ApiDemo.dll
 C:\Users\raile\Documents\EduHub\obj\Debug\net10.0\ApiDemo.pdb
 C:\Users\raile\Documents\EduHub\obj\Debug\net10.0\ApiDemo.genruntimeconfig.cache
 C:\Users\raile\Documents\EduHub\obj\Debug\net10.0\ref\ApiDemo.dll
-C:\Users\raile\Documents\EduHub\obj\Debug\net10.0\compressed\qvv7f1s1x6-{0}-uv779gfjiu-uv779gfjiu.gz
-C:\Users\raile\Documents\EduHub\obj\Debug\net10.0\compressed\mo2fvwtrr1-{0}-067do9lsz6-067do9lsz6.gz
+C:\Users\raile\Documents\EduHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\raile\Documents\EduHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\raile\Documents\EduHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\raile\Documents\EduHub\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\raile\Documents\EduHub\obj\Debug\net10.0\compressed\mo2fvwtrr1-{0}-weggwivjvc-weggwivjvc.gz
+C:\Users\raile\Documents\EduHub\obj\Debug\net10.0\compressed\qvv7f1s1x6-{0}-sf0jzbqgoz-sf0jzbqgoz.gz
